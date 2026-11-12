@@ -4,7 +4,7 @@
 */
 (function () {
   var KEY = "drt-popup-seen";
-  var WA = "https://wa.me/3530830124771?text=Quero%20tirar%20minha%20DRT";
+  var WA = "https://wa.me/5548991056129?text=Quero%20tirar%20minha%20DRT";
   var PAGE = "https://drt.cursonalta.com/";
 
   function seen() {
